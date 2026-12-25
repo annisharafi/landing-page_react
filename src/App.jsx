@@ -1,12 +1,18 @@
-import { useState } from 'react'
+import { Star } from 'lucide-react'
 import './App.css'
 import Button from './ui/Button.jsx'
+import Card from './ui/Card.jsx'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-  <Button label="Menu" />
+    <div className="app">
+      <Button label="Menu" />
+      <Card
+        icon={Star}
+        title="Feature Title"
+        description="This is a description of the feature."
+      />
+    </div>
   )
 }
 
