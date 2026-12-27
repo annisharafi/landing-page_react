@@ -8,10 +8,9 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar__logo">Kopi Pagi</div>
-      <div className="navbar__actions">
+      <div className="navbar__actions" onClick={() => setIsOpen((open) => !open)}>
         <Button
           label={isOpen ? "Close" : "Menu"}
-          onClick={() => setIsOpen((open) => !open)}
           aria-expanded={isOpen}
           aria-controls="navbar-links"
         />
