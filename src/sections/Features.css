@@ -1,0 +1,16 @@
+.features {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+.features__title {
+  margin-bottom: 2rem;
+}
+
+.features__cards {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
