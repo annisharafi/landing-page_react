@@ -2,7 +2,7 @@ import './App.css'
 import Navbar from './sections/Navbar'
 import Hero from './sections/Hero'
 import Features from './sections/Features'
-
+import FaqList from './sections/FaqList'
 
 function App() {
   return (
@@ -12,6 +12,9 @@ function App() {
     <Hero />
     <div className="divider"></div>
     <Features />
+    <div className="divider"></div>
+    <FaqList />
+
     </div>
   )
 }

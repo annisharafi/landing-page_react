@@ -1,7 +1,7 @@
 import "./FaqItem.css";
 import { useState } from "react";
 
-export default function FaqItems({ questions, answers}) {
+export default function FaqItems({ faqs}) {
   const [openIndex, setOpenIndex] = useState(null);
 
   const toggleItem = (index) => {
@@ -9,16 +9,16 @@ export default function FaqItems({ questions, answers}) {
   };
   return (
   <div className="faq-items">
-      {questions.map((question, index) => (
+      {faqs.map((faq, index) => (
         <div className="faq-item" key={index} onClick={() => toggleItem(index)}>
           <div className="faq-item__question">
-            <span>{question}</span>
+            <span>{faq.question}</span>
             <span>{openIndex === index ? "-" : "+"}</span>
           </div>
           
           {openIndex === index && (
             <div className="faq-item__answer">
-              {answers[index]}
+              {faq.answer}
             </div>
           )}
         </div>

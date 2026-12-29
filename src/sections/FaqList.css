@@ -1,0 +1,12 @@
+.faq-list{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.faq-item__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
