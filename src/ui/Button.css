@@ -1,14 +1,28 @@
+/* dipakai semua tombol */
 .button {
     padding: 10px 18px;
     border: 1px solid var(--border);
     border-radius: 8px;
-    color: white;
     inline-size: fit-content;
+    cursor: pointer;
+}
+
+/* tombol biasa */
+.button--secondary {
+    color: white;
     background-color: var(--bg);
 }
 
-.button:hover {
+.button--secondary:hover {
     background-color: var(--bg-hover);
 }
 
+/* tombol utama */
+.button--primary {
+    color: #1f1f1f;
+    background-color: white;
+}
 
+.button--primary:hover {
+    background-color: #dddddd;
+}

@@ -8,7 +8,7 @@ export default function Hero() {
         <h1 className="hero__title">Fresh coffee, delivered</h1>
         <p className="hero__subtitle">From our kitchen to your door.</p>
         <div className="hero__actions">
-          <Button label="Order now" />  
+          <Button label="Order now" variant="primary" />  
           <Button label="See the menu" />
         </div>
       </div>
